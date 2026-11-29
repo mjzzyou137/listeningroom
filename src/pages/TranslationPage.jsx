@@ -74,7 +74,7 @@ export default function TranslationPage({ lessonId, levelFilter = 'ALL' }) {
 
   // Load data
   useEffect(() => {
-    fetch('/data/translation-practice.json?v=20261129_205')
+    fetch('/data/translation-practice.json?v=20261129_c2')
       .then((res) => {
         if (!res.ok) throw new Error('Không thể tải dữ liệu luyện dịch');
         return res.json();
@@ -711,7 +711,7 @@ export default function TranslationPage({ lessonId, levelFilter = 'ALL' }) {
           <span className="translation-hero-badge">400 CHỦ ĐỀ · TỪ DỄ ĐẾN KHÓ</span>
           <h1>Luyện Dịch 400 Bài Khóa Tiếng Anh</h1>
           <p>
-            Luyện tập chuyển ngữ từ tiếng Việt sang tiếng Anh theo 400 bài khóa qua 4 phần từ A1 đến B2. Tự viết bản dịch vào dòng kẻ, kiểm tra đối chiếu từng từ đúng/sai và rèn luyện phản xạ ngữ pháp tự nhiên.
+            Luyện tập chuyển ngữ từ tiếng Việt sang tiếng Anh theo 400 bài khóa từ A1 đến C2. Tự viết bản dịch vào dòng kẻ, kiểm tra đối chiếu từng từ đúng/sai và rèn luyện phản xạ ngữ pháp tự nhiên.
           </p>
           <div className="translation-stats-row">
             <div className="translation-stat-pill">
@@ -774,6 +774,20 @@ export default function TranslationPage({ lessonId, levelFilter = 'ALL' }) {
               onClick={() => setSelectedLevel('B2')}
             >
               B2
+            </button>
+            <button
+              type="button"
+              className={`translation-level-tab ${selectedLevel === 'C1' ? 'active' : ''}`}
+              onClick={() => setSelectedLevel('C1')}
+            >
+              C1
+            </button>
+            <button
+              type="button"
+              className={`translation-level-tab ${selectedLevel === 'C2' ? 'active' : ''}`}
+              onClick={() => setSelectedLevel('C2')}
+            >
+              C2
             </button>
           </div>
 

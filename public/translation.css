@@ -280,6 +280,16 @@
   color: #7e22ce;
 }
 
+.translation-badge.c1 {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.translation-badge.c2 {
+  background: #fce7f3;
+  color: #be185d;
+}
+
 .translation-card-num {
   font-size: 12px;
   font-weight: 700;
